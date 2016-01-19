@@ -1,0 +1,1 @@
+what we need to do: iMovie on 9 macs fix garage band on macs. install iWork suite create guide book for adobe
